@@ -1,0 +1,10 @@
+1. Small!
+2. Do One Thing
+3. One Level of Abstraction per Function
+4. Switch Statements
+5. Use Descriptive Names
+5. Function Arguments should be Less
+6. Have No Side Effects
+7. Prefer Exceptions to Returning Error Codes
+8. DRY (Don't Repeat Yourself)
+9. Structured Programming
