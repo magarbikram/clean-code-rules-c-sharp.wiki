@@ -1,10 +1,12 @@
 * Function should be small
 * One Level of Abstraction per Function should help to keep function smaller.
 
-## Long function example
+## Long Function
 Not only is it long, but it’s got duplicated
 code, lots of odd strings, and many strange and inobvious data types and APIs. See how
 much sense you can make of it in the next three minutes.
+
+[Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/HtmlUtilityHelper.cs#L11) for below code snippet
 ```
 public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool includeSuiteSetup)
 {
@@ -68,6 +70,8 @@ public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool in
 
 ## Refactored to Smaller Function
 With few simple method extractions, some renaming and little restructuring
+
+[Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/HtmlUtilityHelperRefactor1.cs#L11) for below code snippet
 ```
 public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool isSuite)
 {
@@ -89,7 +93,8 @@ public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool is
 ```
 
 ## Refactored to Even Smaller Function
-Above function should be shortened to below function
+Above function should be shortened to below function. 
+[Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/HtmlUtilityHelperRefactor2.cs#L11) for below code snippet
 ```
 public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool isSuite)
 {
