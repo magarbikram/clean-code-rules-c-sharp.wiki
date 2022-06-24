@@ -1,4 +1,4 @@
-1. Small!
+1. [Small!](https://github.com/magarbikram/clean-code-rules-c-sharp/wiki/Function-should-be-Small!)
 2. Do One Thing
 3. One Level of Abstraction per Function
 4. Switch Statements
