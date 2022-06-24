@@ -1,7 +1,7 @@
 * Function should be small
 * One Level of Abstraction per Function should help to keep function smaller.
 
-### Long function example
+## Long function example
 Not only is it long, but it’s got duplicated
 code, lots of odd strings, and many strange and inobvious data types and APIs. See how
 much sense you can make of it in the next three minutes.
