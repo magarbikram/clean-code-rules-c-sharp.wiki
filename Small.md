@@ -84,3 +84,19 @@ public static string BuildTestableHtmlForPageData(PageData pageData, bool isSuit
             return pageData.GetHtml();
         }
 ```
+
+## Refactored to Even Smaller Function
+
+```
+public static string BuildTestableHtmlForPageData(PageData pageData, bool isSuite)
+        {
+            bool isTestPage = pageData.HasAttribute("Test");
+            
+            if (isTestPage)
+            {
+                IncludeSetupAndTearDownPages(pageData, isSuite);
+            }
+
+            return pageData.GetHtml();
+        }
+```
