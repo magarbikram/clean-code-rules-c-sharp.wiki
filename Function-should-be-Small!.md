@@ -89,7 +89,7 @@ public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool is
 ```
 
 ## Refactored to Even Smaller Function
-
+Above function should be shortened to below function
 ```
 public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool isSuite)
 {
