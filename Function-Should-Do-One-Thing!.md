@@ -57,3 +57,6 @@ public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool is
 }
 
 ```
+
+So, another way to know that a function is doing more than “one thing” is if you can
+extract another function from it with a name that is not merely a restatement of its implementation
