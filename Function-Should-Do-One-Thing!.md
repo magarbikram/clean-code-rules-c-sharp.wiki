@@ -34,3 +34,26 @@ HTML."
 
 If a function does only those steps that are one level below the stated name of the
 function, then the function is doing one thing.
+
+Code below is in two level of abstraction, as we were able to shrink it down to above code
+
+[Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/HtmlUtilityHelperRefactor1.cs#L11) for below code snippet
+```
+public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool isSuite)
+{
+    bool isTestPage = pageData.HasAttribute("Test");
+    
+    if (isTestPage)
+    {
+        WikiPage testPage = pageData.GetWikiPage();
+        StringBuilder newPageContent = new StringBuilder();
+        IncludeSetupPages(testPage, newPageContent, isSuite);
+        newPageContent.Append(pageData.GetContent());
+        IncludeTearDownPages(isSuite, testPage, newPageContent);
+        pageData.SetContent(newPageContent.ToString());
+    }
+
+    return pageData.GetHtml();
+}
+
+```
