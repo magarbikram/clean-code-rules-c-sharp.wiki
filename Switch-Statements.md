@@ -3,7 +3,7 @@ By their nature, switch statements always do N things. Unfortunately we can’t 
 We do this, of course, withpolymorphism.
 
 ## Original Implmentation
-Consider CalculatePay method in Payroll.cs
+Consider CalculatePay method in [Payroll.cs](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/Payroll.cs)
 
 ```
 public Money CalculatePay(Employee employee)
@@ -34,7 +34,7 @@ public Money CalculatePay(Employee employee)
 The solution to this problem is to bury the switch statement in the basement of an [ABSTRACT FACTORY](https://refactoring.guru/design-patterns/abstract-factory/csharp/example) and never let anyone see it. The factory will use the switch statement to create appropriate instances of the derivatives of Employee, and the various functions, such as CalculatePay, IsPayday, and DeliverPay, will be dispatched polymorphically through the Employee interface.
 
 ## Refactoring
-PayrollRefactor1.cs, Employee.cs, EmployeeFactory.cs, IEmployeeFactory
+[PayrollRefactor1.cs](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/PayrollRefactor1.cs), [Employee.cs](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/Employee.cs), [EmployeeFactory.cs](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/EmployeeFactory.cs), [IEmployeeFactory.cs](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/3eb19aacfe9d18daf9a3caf3baee3b58f4293413/CleanCode/IEmployeeFactory.cs)
 ```
 public abstract class Employee
 {
