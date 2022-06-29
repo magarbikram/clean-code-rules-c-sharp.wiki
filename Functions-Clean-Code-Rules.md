@@ -3,8 +3,8 @@
 3. [One Level of Abstractions per Function](https://github.com/magarbikram/clean-code-rules-c-sharp/wiki/One-Level-of-Abstraction-per-Function)
 4. [Few Switch Statements](https://github.com/magarbikram/clean-code-rules-c-sharp/wiki/Switch-Statements)
 5. [Use Descriptive Name](https://github.com/magarbikram/clean-code-rules-c-sharp/wiki/Use-Descriptive-Function-Name)
-5. Function Arguments should be Less
-6. Have No Side Effects
-7. Prefer Exceptions to Returning Error Codes
+5. [Function Arguments should be Less](https://github.com/magarbikram/clean-code-rules-c-sharp/wiki/Function-Argument-Should-be-Less!)
+6. [Have No Side Effects](https://github.com/magarbikram/clean-code-rules-c-sharp/wiki/Have-No-Side-Effects)
+7. [Prefer Exceptions to Returning Error Codes](https://github.com/magarbikram/clean-code-rules-c-sharp/wiki/Prefer-Exceptions-to-Returning-Error-Codes)
 8. DRY (Don't Repeat Yourself)
 9. Structured Programming
