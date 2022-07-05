@@ -1,4 +1,4 @@
-### [Meaningful Names](/meaningful-names)
+### [Meaningful Names](meaningful-names)
 ### Function - Clean Code Rules
    1. [Small!](https://github.com/magarbikram/clean-code-rules-c-sharp/wiki/Function-should-be-Small!)
    2. [Do One Thing!](https://github.com/magarbikram/clean-code-rules-c-sharp/wiki/Function-Should-Do-One-Thing!)
