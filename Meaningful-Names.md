@@ -9,7 +9,7 @@ The name of a variable, function, or class, should answer all the big questions.
 Choosing names that reveal intent can make it much easier to understand and change code. What is the purpose of this code?  
 [Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/MineSweeper.cs)
 ```
-public IList<int[]> getThem()
+public IList<int[]> GetThem()
 {
     IList<int[]> list1 = new List<int[]>();
     foreach (int[] x in theList)
