@@ -4,7 +4,7 @@ There will be an example written out in c# to understand better.
 
 Leave the campground cleaner than you found it. (**The Boy Scout Rule**)
 
-1. Meaningful Names  
+1. [Meaningful Names](../Meaningful-Names)  
 2. [Functions](https://github.com/magarbikram/clean-code-rules-c-sharp/wiki/Functions-Clean-Code-Rules)
 3. Comments
 4. Formatting
