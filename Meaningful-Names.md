@@ -11,7 +11,7 @@ Choosing names that reveal intent can make it much easier to understand and chan
 public IList<int[]> getThem()
 {
     IList<int[]> list1 = new List<int[]>();
-    foreach (int[] x in gameBoard)
+    foreach (int[] x in theList)
     {
         if (x[0] == 4)
         {
