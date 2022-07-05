@@ -6,7 +6,8 @@ Choosing good names takes time but saves more than it takes. So take care with y
 The name of a variable, function, or class, should answer all the big questions. It should tell you why it exists, what it does, and how it is used. If a name requires a comment, then the name does not reveal its intent.  
 `int d; // elapsed time in days` vs `int elapsedTimeInDays;`
 
-Choosing names that reveal intent can make it much easier to understand and change code. What is the purpose of this code?
+Choosing names that reveal intent can make it much easier to understand and change code. What is the purpose of this code?  
+[Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/MineSweeper.cs)
 ```
 public IList<int[]> getThem()
 {
@@ -30,9 +31,10 @@ Even though this code is simple, but still hard to understand.
 
 The answers to these questions are not present in the code sample, but they could have been. Say that we’re working in a mine sweeper game. We find that the board is a list of cells called _theList_. Let’s rename that to `gameBoard`.  
   
-Each cell on the board is represented by a simple array. We further find that the _zeroth subscript_ is the location of a _status_ value and that a status value of _4_ means “flagged.” Just by giving these concepts names we can improve the code considerably:
+Each cell on the board is represented by a simple array. We further find that the _zeroth subscript_ is the location of a _status_ value and that a status value of _4_ means “flagged.” Just by giving these concepts names we can improve the code considerably:  
+[Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/MineSweeperRefactor1.cs)
 ```
-public IList<int[]> getFlaggedCells()
+public IList<int[]> GetFlaggedCells()
 {
     IList<int[]> flaggedCells = new List<int[]>();
     foreach (int[] cell in gameBoard)
@@ -45,7 +47,7 @@ public IList<int[]> getFlaggedCells()
     return flaggedCells;
 }
 ```
-or even better with Cell class
+or even better with Cell class  [Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/MineSweeperRefactor2.cs)
 ```
 public IList<Cell> GetFlaggedCells()
 {
