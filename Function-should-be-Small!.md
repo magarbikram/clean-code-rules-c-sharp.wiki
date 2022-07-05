@@ -109,3 +109,12 @@ public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool is
 }
 
 ```
+
+## Final Refactored Code  
+[Full Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/HtmlUtilityHelperRefactor3.cs#L13)
+```
+public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool isSuite)
+{
+    return SetupTeardownIncluder.Render(pageData, isSuite);
+}
+```
