@@ -6,7 +6,7 @@ The only problem is that, it is hard to know what "one thing" is.
 
 Does a function below do one thing?  
 [Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/HtmlUtilityHelperRefactor2.cs#L11) for below code snippet
-```
+```csharp
 public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool isSuite)
 {
     bool isTestPage = pageData.HasAttribute("Test");
@@ -38,7 +38,7 @@ function, then the function is doing one thing.
 Code below is in two level of abstraction, as we were able to shrink it down to above code
 
 [Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/HtmlUtilityHelperRefactor1.cs#L11) for below code snippet
-```
+```csharp
 public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool isSuite)
 {
     bool isTestPage = pageData.HasAttribute("Test");
