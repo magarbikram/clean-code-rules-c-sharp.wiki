@@ -2,7 +2,7 @@ In order to make sure our functions are doing “one thing,” we need to make s
 
 Function below break this rule
 [Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/HtmlUtilityHelper.cs#L11) for below code snippet
-```
+```csharp
 public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool includeSuiteSetup)
 {
     WikiPage wikiPage = pageData.GetWikiPage();
