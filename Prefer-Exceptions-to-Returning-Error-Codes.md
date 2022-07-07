@@ -1,9 +1,9 @@
 Returning error codes from command functions is a subtle violation of command query separation. It promotes commands being used as expressions in the predicates of if statements.
-```
+```csharp
 if (DeletePage(page) == E_OK)
 ```
 It lead to deeply nested structures. When you return an error code, you create the problem that the caller must deal with the error immediately.
-```
+```csharp
 if (DeletePage(page) == E_OK)
 {
     if (registry.DeleteReference(page.name) == E_OK)
@@ -29,7 +29,7 @@ else
 }
 ```  
 On the other hand, if you use exceptions instead of returned error codes, then the error processing code can be separated from the happy path code and can be simplified:
-```
+```csharp
 try
 {
     DeletePage(page);
@@ -44,7 +44,7 @@ catch (Exception e)
 
 ## Extract Try/Catch Blocks
 Try/catch blocks are ugly in their own right. They confuse the structure of the code and mix error processing with normal processing. So it is better to extract the bodies of the try and catch blocks out into functions of their own.
-```
+```csharp
 public class PageHelper
 {
     ...
