@@ -8,7 +8,7 @@ The name of a variable, function, or class, should answer all the big questions.
 
 Choosing names that reveal intent can make it much easier to understand and change code. What is the purpose of this code?  
 [Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/MineSweeper.cs)
-```
+```csharp
 public IList<int[]> GetThem()
 {
     IList<int[]> list1 = new List<int[]>();
@@ -33,7 +33,7 @@ The answers to these questions are not present in the code sample, but they coul
   
 Each cell on the board is represented by a simple array. We further find that the _zeroth subscript_ is the location of a _status_ value and that a status value of _4_ means “flagged.” Just by giving these concepts names we can improve the code considerably:  
 [Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/MineSweeperRefactor1.cs)
-```
+```csharp
 public IList<int[]> GetFlaggedCells()
 {
     IList<int[]> flaggedCells = new List<int[]>();
@@ -48,7 +48,7 @@ public IList<int[]> GetFlaggedCells()
 }
 ```
 or even better with Cell class  [Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/MineSweeperRefactor2.cs)
-```
+```csharp
 public IList<Cell> GetFlaggedCells()
 {
     IList<Cell> flaggedCells = new List<Cell>();
