@@ -1,7 +1,7 @@
 Side effects are lies. Your function promises to do one thing, but it also does other hidden things.
 
 Consider, for example, the seemingly innocuous function
-```
+```csharp
 public class UserValidator
 {
     private readonly ICryptographer _cryptographer;
