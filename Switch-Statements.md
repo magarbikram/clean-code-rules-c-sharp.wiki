@@ -5,7 +5,7 @@ We do this, of course, withpolymorphism.
 ## Original Implmentation
 Consider CalculatePay method in [Payroll.cs](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/Payroll.cs)
 
-```
+```csharp
 public Money CalculatePay(Employee employee)
 {
     switch (employee.Type)
@@ -35,7 +35,7 @@ The solution to this problem is to bury the switch statement in the basement of 
 
 ## Refactoring
 [PayrollRefactor1.cs](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/PayrollRefactor1.cs), [Employee.cs](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/Employee.cs), [EmployeeFactory.cs](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/EmployeeFactory.cs), [IEmployeeFactory.cs](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/3eb19aacfe9d18daf9a3caf3baee3b58f4293413/CleanCode/IEmployeeFactory.cs)
-```
+```csharp
 public abstract class Employee
 {
     public EmployeeType Type { get; internal set; }
