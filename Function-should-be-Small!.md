@@ -7,7 +7,7 @@ code, lots of odd strings, and many strange and inobvious data types and APIs. S
 much sense you can make of it in the next three minutes.
 
 [Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/HtmlUtilityHelper.cs#L11) for below code snippet
-```
+```csharp
 public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool includeSuiteSetup)
 {
     WikiPage wikiPage = pageData.GetWikiPage();
@@ -72,7 +72,7 @@ public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool in
 With few simple method extractions, some renaming and little restructuring
 
 [Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/HtmlUtilityHelperRefactor1.cs#L11) for below code snippet
-```
+```csharp
 public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool isSuite)
 {
     bool isTestPage = pageData.HasAttribute("Test");
@@ -95,7 +95,7 @@ public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool is
 ## Refactored to Even Smaller Function
 Above function should be shortened to below function. 
 [Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/HtmlUtilityHelperRefactor2.cs#L11) for below code snippet
-```
+```csharp
 public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool isSuite)
 {
     bool isTestPage = pageData.HasAttribute("Test");
@@ -112,7 +112,7 @@ public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool is
 
 ## Final Refactored Code  
 [Full Source Code](https://github.com/magarbikram/clean-code-rules-c-sharp/blob/main/CleanCode/HtmlUtilityHelperRefactor3.cs#L13)
-```
+```csharp
 public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool isSuite)
 {
     return SetupTeardownIncluder.Render(pageData, isSuite);
