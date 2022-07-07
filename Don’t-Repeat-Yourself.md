@@ -2,7 +2,7 @@ Duplication may be the root of all evil in software. Many principles and practic
 
 Could you spot duplication in code below
 
-```
+```csharp
 public static string RenderPageWithSetupsAndTeardowns(PageData pageData, bool includeSuiteSetup)
 {
     WikiPage wikiPage = pageData.GetWikiPage();
