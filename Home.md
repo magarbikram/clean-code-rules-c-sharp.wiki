@@ -6,7 +6,7 @@ Leave the campground cleaner than you found it. (**The Boy Scout Rule**)
 
 1. [Meaningful Names](Meaningful-Names)  
 2. [Functions](Functions-Clean-Code-Rules)
-3. Comments
+3. [Comments](Comments)
 4. Formatting
 5. Objects and Data Strucutures
 6. Error Handling
